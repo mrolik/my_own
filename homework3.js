@@ -7,5 +7,3 @@ function pow (x, y){
     return result;
 }
 console.log(pow(2, 2));
-
-  
